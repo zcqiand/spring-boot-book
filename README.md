@@ -1,57 +1,59 @@
-# Spring Boot 从入门到项目实践 - 代码清单
+# Spring Boot: From Getting Started to Production Projects - Code Listings
 
-## 关于本书
+English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
-《Spring Boot 从入门到项目实践》是一本基于 Spring Boot 3.4.x 与 Java 21 的企业级开发实战书，从自动配置等核心机制一路讲到生产级多租户架构，目标是让读者不仅「会用」Spring Boot，更理解「什么时候用」「为什么这样用」，并具备交付生产级应用的能力。
+## About This Book
 
-全书 56 章，两个完整生产级项目贯穿始终：建筑工程实验室管理系统（Spring Boot 3.4.1 + PostgreSQL 18）与 SaaS 多租户统一身份管理平台（Spring Boot 3.4.0 + PostgreSQL 18），案例章代码全部绑定真实可跑工程；路线从项目初始化、数据访问、事务与测试，延伸到 OAuth 令牌签发、多租户数据隔离，直至 Kubernetes 部署，学完能独立交付完整的 SaaS 身份管理系统。如果你是一名有一年及以上编程经验、熟悉 Java 与 Spring MVC 的开发者，这本书适合你：希望用 Spring Boot 提升开发效率的后端工程师、需要一个人走完从需求到部署全流程的独立开发者或小团队成员，以及对 Spring Boot 3.x 新特性感兴趣的技术爱好者。
+*Spring Boot: From Getting Started to Production Projects* is a hands-on enterprise development book based on Spring Boot 3.4.x and Java 21. It runs from core mechanisms such as auto-configuration all the way to production-grade multi-tenant architecture, aiming to help readers not only "know how to use" Spring Boot but also understand "when to use it" and "why use it this way", and to be able to deliver production-grade applications.
 
-## 本书特点
+The book has 56 chapters and runs two complete production-grade projects throughout: a construction engineering laboratory management system (Spring Boot 3.4.1 + PostgreSQL 18) and a SaaS multi-tenant unified identity management platform (Spring Boot 3.4.0 + PostgreSQL 18). All case-chapter code is bound to real, runnable projects; the path goes from project initialization, data access, transactions, and testing, on to OAuth token issuance and multi-tenant data isolation, and finally to Kubernetes deployment. After finishing the book, you will be able to independently deliver a complete SaaS identity management system. If you are a developer with one or more years of programming experience who is familiar with Java and Spring MVC, this book is for you: backend engineers who want to use Spring Boot to improve development efficiency, independent developers or members of small teams who need to carry the whole process from requirements to deployment on their own, and technology enthusiasts interested in the new features of Spring Boot 3.x.
 
-**第一，应用目标驱动。** 每一章开头都明确「学完这章你能交付什么」，并且这些目标都是真实的可交付成果。
+## What Makes This Book Different
 
-**第二，两个完整生产级项目。** 建筑工程实验室管理系统与 SaaS 统一身份管理系统两个企业级案例贯穿始终，案例工程已冻结 tag，clone 即跑。
+**First, driven by application goals.** Every chapter opens by stating "what you can deliver after finishing this chapter", and those goals are all real deliverables.
 
-**第三，扩展机制的实战组合。** 用对比表格和决策框架帮你建立「什么时候用、为什么这样用」的选择直觉，而非死记最佳实践。
+**Second, two complete production-grade projects.** Two enterprise-grade cases — the construction engineering laboratory management system and the SaaS unified identity management system — run throughout the book. The case projects have frozen tags: clone and run.
 
-**第四，生产级终点线。** 从自动配置一路推进到多租户架构与 Kubernetes 部署，读完即具备独立交付生产级 Spring Boot 应用的能力。
+**Third, practical combinations of extension mechanisms.** Comparison tables and decision frameworks help you build the instinct for "when to use it and why use it this way", instead of memorizing best practices.
 
-## 案例仓库
+**Fourth, a production-grade finish line.** From auto-configuration all the way to multi-tenant architecture and Kubernetes deployment — by the end, you will be able to independently deliver production-grade Spring Boot applications.
 
-| 仓库名 | 说明 |
+## Case Repositories
+
+| Repository | Description |
 | :--- | :--- |
-| [lab-management-system-springboot](https://github.com/zcqiand/lab-management-system-springboot) @ v0.1.47-20260926 | 基于 Java 21 / Spring Boot 3.4.1 / PostgreSQL 18 的建筑工程实验室管理系统实战项目，覆盖检测样本、检测项目目录与报表流程等业务模块 |
-| [saas-identity-platform-springboot](https://github.com/zcqiand/saas-identity-platform-springboot) @ v0.2.34-20260926 | 基于 Java 21 / Spring Boot 3.4.0 / PostgreSQL 18 的 SaaS 多租户统一身份管理平台实战项目，覆盖多租户、JWT 认证、OAuth 令牌与审计拦截 |
+| [lab-management-system-springboot](https://github.com/zcqiand/lab-management-system-springboot) @ v0.1.47-20260926 | A hands-on construction engineering laboratory management system built on Java 21 / Spring Boot 3.4.1 / PostgreSQL 18, covering business modules such as inspection samples, test item catalogs, and report workflows |
+| [saas-identity-platform-springboot](https://github.com/zcqiand/saas-identity-platform-springboot) @ v0.2.34-20260926 | A hands-on SaaS multi-tenant unified identity management platform built on Java 21 / Spring Boot 3.4.0 / PostgreSQL 18, covering multi-tenancy, JWT authentication, OAuth tokens, and audit interception |
 
-> 配套案例仓库为独立可跑工程，已冻结 tag，含完整测试与 CI，clone 即跑。
+> The companion case repositories are standalone runnable projects with frozen tags and complete tests and CI: clone and run.
 
-## 代码清单说明
+## About the Code Listings
 
-本书所有代码清单均收录于本目录，对应书稿中「代码清单 N-M」标题块。
+All code listings from the book are collected in this directory, corresponding to the "代码清单 N-M" (Listing N-M) caption blocks in the manuscript.
 
-### 运行环境
+### Environment
 
 ```bash
-# 环境要求：JDK 21 + Maven 3.9+（案例仓库为 Spring Boot 3.4.x 工程），另需 PostgreSQL 18 数据库
+# Requirements: JDK 21 + Maven 3.9+ (the case repositories are Spring Boot 3.4.x projects), plus a PostgreSQL 18 database
 java -version
 mvn -version
 docker run --name pg18-book -e POSTGRES_PASSWORD=pg123456 -p 5432:5432 -d postgres:18
-# 克隆案例仓库、切到冻结 tag 后编译并启动（以实验室管理系统为例）
+# Clone a case repository, check out the frozen tag, then build and start it (using the laboratory management system as an example)
 git clone https://github.com/zcqiand/lab-management-system-springboot.git
 cd lab-management-system-springboot && git checkout v0.1.47-20260926
-# 数据库连接按仓库内 resources 配置文件调整为实际环境
+# Adjust the database connection to your actual environment in the repository's resources configuration file
 mvn clean package
 mvn spring-boot:run
-# 运行单个清单文件：Java 清单为案例仓实码摘录，放回 src/main/java 对应包路径后随工程编译运行
+# Running a single listing: Java listings are excerpts from real case-repo code; put them back under the matching package path in src/main/java and compile and run them with the project
 mvn compile
-# 运行工程自带测试
+# Run the project's built-in tests
 mvn test
 ```
 
-### 目录结构
+### Directory Structure
 
 ```
 src/
-├── 代码清单1-* … 代码清单56-*   # 第 1-56 章，共 561 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
-└── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
+├── 代码清单1-* … 代码清单56-*   # Chapters 1-56, 561 listing files in total (named 「代码清单N-M_ 描述.扩展名」, i.e. ListingN-M_description.ext)
+└── extracted_code_manifest.json   # Index of all listings (title/lang/chapter_file/line/extracted_file/source)
 ```
