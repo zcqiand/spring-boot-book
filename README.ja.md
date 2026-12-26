@@ -54,6 +54,6 @@ mvn test
 
 ```
 src/
-├── 代码清单1-* … 代码清单56-*   # 第 1-56 章、合計 561 個のリストファイル（命名は「代码清单N-M_ 描述.扩展名」）
+├── 代码清单1-* … 代码清单55-*   # 第 1-55 章、合計 535 個のリストファイル（命名は「代码清单N-M_ 描述.扩展名」）
 └── extracted_code_manifest.json   # 全リストのインデックス（title/lang/chapter_file/line/extracted_file/source）
 ```

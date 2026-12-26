@@ -54,6 +54,6 @@ mvn test
 
 ```
 src/
-├── 代码清单1-* … 代码清单56-*   # Chapters 1-56, 561 listing files in total (named 「代码清单N-M_ 描述.扩展名」, i.e. ListingN-M_description.ext)
+├── 代码清单1-* … 代码清单55-*   # Chapters 1-55, 535 listing files in total (named 「代码清单N-M_ 描述.扩展名」, i.e. ListingN-M_description.ext)
 └── extracted_code_manifest.json   # Index of all listings (title/lang/chapter_file/line/extracted_file/source)
 ```

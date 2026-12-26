@@ -2952,14 +2952,6 @@
     "source": null
   },
   {
-    "title": "代码清单31-6: .dockerignore",
-    "lang": "text",
-    "chapter_file": "chapter-031.md",
-    "line": 283,
-    "extracted_file": "src\\代码清单31-6_ .dockerignore.txt",
-    "source": null
-  },
-  {
     "title": "代码清单31-7: 演示应用Dockerfile",
     "lang": "dockerfile",
     "chapter_file": "chapter-031.md",
@@ -3608,14 +3600,6 @@
     "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/entity/SampleReceiptEntity.java"
   },
   {
-    "title": "代码清单37-5: 项目立项书骨架（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-037.md",
-    "line": 200,
-    "extracted_file": "src\\代码清单37-5_ 项目立项书骨架（草案示意）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单38-1: 检测记录控制器：契约接口与租户收口",
     "lang": "java",
     "chapter_file": "chapter-038.md",
@@ -3648,14 +3632,6 @@
     "source": "code/lab-management-system-springboot/src/main/resources/application.yml"
   },
   {
-    "title": "代码清单38-5: 分层架构设计文档骨架（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-038.md",
-    "line": 208,
-    "extracted_file": "src\\代码清单38-5_ 分层架构设计文档骨架（草案示意）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单39-1: 检测专项实体：业务编码主键与平台级声明",
     "lang": "java",
     "chapter_file": "chapter-039.md",
@@ -3678,14 +3654,6 @@
     "line": 134,
     "extracted_file": "src\\代码清单39-3_ 检测参数实体：三名归一与别名 jsonb.java",
     "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/entity/InspectionParameterEntity.java"
-  },
-  {
-    "title": "代码清单39-4: 字典表设计规范清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-039.md",
-    "line": 226,
-    "extracted_file": "src\\代码清单39-4_ 字典表设计规范清单（草案示意）.txt",
-    "source": null
   },
   {
     "title": "代码清单40-1: 接样单实体的流转骨架字段",
@@ -3726,14 +3694,6 @@
     "line": 218,
     "extracted_file": "src\\代码清单40-5_ ext 整包补录：契约必填与整体替换.java",
     "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/service/SampleService.java"
-  },
-  {
-    "title": "代码清单40-6: 流程状态机设计清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-040.md",
-    "line": 246,
-    "extracted_file": "src\\代码清单40-6_ 流程状态机设计清单（草案示意）.txt",
-    "source": null
   },
   {
     "title": "代码清单41-1: 检测记录控制器：契约接口挂载六个端点",
@@ -3784,14 +3744,6 @@
     "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/service/TestRecordService.java"
   },
   {
-    "title": "代码清单41-7: 数据录入模块设计清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-041.md",
-    "line": 185,
-    "extracted_file": "src\\代码清单41-7_ 数据录入模块设计清单（草案示意）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单42-1: 分发方法：一个阶段守一个站",
     "lang": "java",
     "chapter_file": "chapter-042.md",
@@ -3824,14 +3776,6 @@
     "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/service/ReportFlowService.java"
   },
   {
-    "title": "代码清单42-5: 流程服务设计清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-042.md",
-    "line": 192,
-    "extracted_file": "src\\代码清单42-5_ 流程服务设计清单（草案示意）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单43-1: SummaryService 类声明、ALL 常量与六列定义",
     "lang": "java",
     "chapter_file": "chapter-043.md",
@@ -3856,14 +3800,6 @@
     "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/service/SummaryService.java"
   },
   {
-    "title": "代码清单43-4: 统计接口设计清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-043.md",
-    "line": 152,
-    "extracted_file": "src\\代码清单43-4_ 统计接口设计清单（草案示意）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单44-1: 检测标准实体：128 长度主键、状态转换器与溯源两列",
     "lang": "java",
     "chapter_file": "chapter-044.md",
@@ -3886,14 +3822,6 @@
     "line": 143,
     "extracted_file": "src\\代码清单44-3_ 项目↔参数连接表实体：@IdClass 复合主键与资格默认值.java",
     "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/entity/InspectionObjectParameterEntity.java"
-  },
-  {
-    "title": "代码清单44-4: 连接表设计清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-044.md",
-    "line": 240,
-    "extracted_file": "src\\代码清单44-4_ 连接表设计清单（草案示意）.txt",
-    "source": null
   },
   {
     "title": "代码清单45-1: builder 段，先 pom 后 src 的层缓存顺序（摘自 Dockerfile）",
@@ -3952,46 +3880,6 @@
     "source": null
   },
   {
-    "title": "代码清单45-8: 部署上线清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-045.md",
-    "line": 261,
-    "extracted_file": "src\\代码清单45-8_ 部署上线清单（草案示意）.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单46-1: RepositoryPgTest 的八条测试规格（摘自 src/test/java/io/xr/lab/platform/repository/RepositoryPgTest.java）",
-    "lang": "text",
-    "chapter_file": "chapter-046.md",
-    "line": 70,
-    "extracted_file": "src\\代码清单46-1_ RepositoryPgTest 的八条测试规格（摘自 src_test_java_io_xr_lab_platform_repository_RepositoryPgTest.java）.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单46-2: 项目复盘报告骨架（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-046.md",
-    "line": 87,
-    "extracted_file": "src\\代码清单46-2_ 项目复盘报告骨架（草案示意）.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单46-3: 生产部署清单（草案示意，整合第 45 章 fail-fast 口径）",
-    "lang": "text",
-    "chapter_file": "chapter-046.md",
-    "line": 101,
-    "extracted_file": "src\\代码清单46-3_ 生产部署清单（草案示意，整合第 45 章 fail-fast 口径）.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单46-4: 运维手册骨架（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-046.md",
-    "line": 120,
-    "extracted_file": "src\\代码清单46-4_ 运维手册骨架（草案示意）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单47-1: 租户实体 Tenant 的字段定义",
     "lang": "java",
     "chapter_file": "chapter-047.md",
@@ -4032,22 +3920,6 @@
     "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/security/TenantGuard.java"
   },
   {
-    "title": "代码清单47-6: 多租户隔离选型决策文档骨架（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-047.md",
-    "line": 220,
-    "extracted_file": "src\\代码清单47-6_ 多租户隔离选型决策文档骨架（草案示意）.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单47-7: 租户表实体与 Repository 落地六步（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-047.md",
-    "line": 238,
-    "extracted_file": "src\\代码清单47-7_ 租户表实体与 Repository 落地六步（草案示意）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单48-1: AdminTenantsController 类头：实现契约接口的平台级控制器",
     "lang": "java",
     "chapter_file": "chapter-048.md",
@@ -4086,14 +3958,6 @@
     "line": 201,
     "extracted_file": "src\\代码清单48-5_ 更新应用订阅：按租户与客户端定位，null 即不改.java",
     "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/controller/TenantApplicationsController.java"
-  },
-  {
-    "title": "代码清单48-6: Admin API 设计清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-048.md",
-    "line": 233,
-    "extracted_file": "src\\代码清单48-6_ Admin API 设计清单（草案示意）.txt",
-    "source": null
   },
   {
     "title": "代码清单49-1: TenantMembersController 类头与成员列表",
@@ -4160,14 +4024,6 @@
     "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/config/HibernateAuditConfig.java"
   },
   {
-    "title": "代码清单49-9: 身份接口设计清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-049.md",
-    "line": 384,
-    "extracted_file": "src\\代码清单49-9_ 身份接口设计清单（草案示意）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单50-1: TenantContext 全文",
     "lang": "java",
     "chapter_file": "chapter-050.md",
@@ -4214,14 +4070,6 @@
     "line": 219,
     "extracted_file": "src\\代码清单50-6_ TenantMemberRoleRepository 接口全文.java",
     "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/repository/TenantMemberRoleRepository.java"
-  },
-  {
-    "title": "代码清单50-7: 行级隔离防线自检清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-050.md",
-    "line": 241,
-    "extracted_file": "src\\代码清单50-7_ 行级隔离防线自检清单（草案示意）.txt",
-    "source": null
   },
   {
     "title": "代码清单51-1: oAuthAuthorize 方法全文",
@@ -4280,14 +4128,6 @@
     "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/repository/OauthRefreshTokenRepository.java"
   },
   {
-    "title": "代码清单51-8: 授权端点安全自检清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-051.md",
-    "line": 304,
-    "extracted_file": "src\\代码清单51-8_ 授权端点安全自检清单（草案示意）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单52-1: adminClientsCreateClient 全文",
     "lang": "java",
     "chapter_file": "chapter-052.md",
@@ -4336,14 +4176,6 @@
     "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/controller/AdminClientsController.java"
   },
   {
-    "title": "代码清单52-7: OAuth 应用接入与治理清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-052.md",
-    "line": 284,
-    "extracted_file": "src\\代码清单52-7_ OAuth 应用接入与治理清单（草案示意）.txt",
-    "source": null
-  },
-  {
     "title": "代码清单53-1: AuditTimestampInterceptor 全文（省 package、一行 @impl 锚点注释与 import 区）",
     "lang": "java",
     "chapter_file": "chapter-053.md",
@@ -4358,14 +4190,6 @@
     "line": 104,
     "extracted_file": "src\\代码清单53-2_ HibernateAuditConfig 全文（省 package、一行 @impl 锚点注释与 import 区）.java",
     "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/config/HibernateAuditConfig.java"
-  },
-  {
-    "title": "代码清单53-3: 审计字段规范自检清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-053.md",
-    "line": 164,
-    "extracted_file": "src\\代码清单53-3_ 审计字段规范自检清单（草案示意）.txt",
-    "source": null
   },
   {
     "title": "代码清单54-1: SysMenu 实体声明与字段区（省 package 行、import 区）",
@@ -4398,14 +4222,6 @@
     "line": 232,
     "extracted_file": "src\\代码清单54-4_ meGetMyMenus 与 assembleMenus、buildTree（方法摘录）.java",
     "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/controller/MeController.java"
-  },
-  {
-    "title": "代码清单54-5: 角色授权设计自检清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-054.md",
-    "line": 366,
-    "extracted_file": "src\\代码清单54-5_ 角色授权设计自检清单（草案示意）.txt",
-    "source": null
   },
   {
     "title": "代码清单55-1: builder 段，先 pom 后 src 的层缓存顺序（摘自 Dockerfile @ v0.2.34-20260926）",
@@ -4461,30 +4277,6 @@
     "chapter_file": "chapter-055.md",
     "line": 290,
     "extracted_file": "src\\代码清单55-7_ deploy 用户与工作目录（摘自 deploy_setup-vps.sh @ v0.2.34-20260926）.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单55-8: 部署上线清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-055.md",
-    "line": 317,
-    "extracted_file": "src\\代码清单55-8_ 部署上线清单（草案示意）.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单56-1: 运维检查清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-056.md",
-    "line": 80,
-    "extracted_file": "src\\代码清单56-1_ 运维检查清单（草案示意）.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单56-2: 全书分界判据清单（草案示意）",
-    "lang": "text",
-    "chapter_file": "chapter-056.md",
-    "line": 111,
-    "extracted_file": "src\\代码清单56-2_ 全书分界判据清单（草案示意）.txt",
     "source": null
   }
 ]
