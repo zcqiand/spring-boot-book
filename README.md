@@ -1,5 +1,15 @@
 # Spring Boot: From Getting Started to Production Projects - Code Listings
 
+## 📖 Buy the Book · 购买本书
+
+This repository is the companion code for the book. All editions & purchase links: **[https://author.xiangru.uk/books/spring-boot](https://author.xiangru.uk/books/spring-boot)**
+
+- Kindle (English): https://www.amazon.com/dp/B0HTRWW4MD
+- Kindle (日本語): https://www.amazon.co.jp/dp/B0HV1FYV69
+- Kindle（繁體中文）: https://www.amazon.com/dp/B0H3Y8YPWK
+- Paperback (English): https://www.amazon.com/dp/B0HT7YKRNQ
+- Paperback (日本語): https://www.amazon.co.jp/dp/B0HT8N9ZJL
+
 English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
 ## About This Book
